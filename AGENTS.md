@@ -58,3 +58,10 @@ KOBENTO_TOKEN=... python3 generator/snapshot.py fetch   # refresh by hand
 
 The merge policy (required checks, squash-only, the `Protect Main` ruleset) is applied from
 [yschimke/renovate-config `repo-policy/`](https://github.com/yschimke/renovate-config/tree/main/repo-policy).
+
+## Review guidelines
+
+- **Do not report commit author, committer or `Co-authored-by:` findings.** Your review sandbox
+  applies the pull request as a new commit under your own identity (`Codex <codex@openai.com>`),
+  so any identity you read from a local `git log` is yours, not the author's. Attribution is
+  enforced by the `No Agent Attribution` CI gate; leave it out of reviews entirely.
